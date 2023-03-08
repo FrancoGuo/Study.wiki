@@ -1,6 +1,4 @@
-1.安装新的软件和执行命令需要admin权限问题
-公司内部网盘地址（包括idea,java软件安装包）
-[\\corp.gwpnet.com\dfs\SP\IT\pcsolar\software](file://corp.gwpnet.com/dfs/SP/IT/pcsolar/software)
+
 
 2.配置windows高级环境变量问题.
 
@@ -111,16 +109,11 @@ newGson().toJson
 
 
 
-渠道接口，
-（如果请求的参数有变化需要修改接口，否则不用）
-商品配置。
 
-EB部分应用部署手册全链路冒烟测试手册
-EB oms-service- v2 JUNIT 测试
-发布流程，release 流程。
-target setting
 
-做两次生产发版熟悉release流程，然后重点去看商品配置的代码，不管最终年龄这个属性要不要真的改，都假设要改的话该怎么改，这样对商品代码和数据表才吃的透
+
+
+
 
 
 StringUtils.isAnyBlank
