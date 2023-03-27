@@ -39,6 +39,20 @@ wordDict 中的所有字符串 互不相同
 著作权归领扣网络所有。商业转载请联系官方授权，非商业转载请注明出处。
 
 
+# 140
+
+可回溯：
+result = []
+def backtrack(路径, 选择列表):
+    if 满足结束条件:
+        result.add(路径)
+        return
+
+    for 选择 in 选择列表:
+        做选择
+        backtrack(路径, 选择列表)
+        撤销选择
+
 
 
 
